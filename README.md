@@ -77,6 +77,5 @@ A menu-driven console application developed using C programming that brings toge
 
 ## Author
 
-[Kamakshi Sharma]
+Kamakshi Sharma
 
-*Built using C programming as part of the first-year Computer Science & Engineering coursework.*
